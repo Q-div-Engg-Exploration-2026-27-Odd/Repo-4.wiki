@@ -146,11 +146,9 @@ Mechanical System, Electrical System, Control System, Drawing System, and Struct
                     CONTROLLED PATTERN
 ```
 
-# 5.4 FUNCTION CLUSTERING
+## 5.4 FUNCTION CLUSTERING
 
-
-
-![Scribbling Bot Function Cluster](Scribbling%20Bot%20Function%20Cluster%20Diagram%281%29.png)
+<img width="1536" height="1024" alt="function-cluster" src="https://github.com/user-attachments/assets/b448d19e-8dd6-47fd-a75d-66698ecc917e" />
 
 # 5.5 INTERACTION BETWEEN SUBSYSTEMS
 ##  Subsystem List
