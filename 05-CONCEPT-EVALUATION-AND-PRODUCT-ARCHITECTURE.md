@@ -149,7 +149,8 @@ Mechanical System, Electrical System, Control System, Drawing System, and Struct
 # 5.4 FUNCTION CLUSTERING
 
 
-![Function Cluster – Scribbling Bot](https://github.com/user-attachments/assets/cebdebdd-1a2d-48e4-b70e-db26464cb696)
+
+![Scribbling Bot Function Cluster](Scribbling%20Bot%20Function%20Cluster%20Diagram%281%29.png)
 
 # 5.5 INTERACTION BETWEEN SUBSYSTEMS
 ##  Subsystem List
