@@ -2,22 +2,26 @@
 
 **Datum / Reference Concept:** Differential-Drive Scribbling Bot
 
-# Pugh Chart – Scribbling Bot
-
-| Criteria | Design 1 (Datum) | Design 2 | Design 3 | Design 4 |
+| Criteria | Design 1: Rotating Turntable | Design 2: Omniwheel | Design 3: Polar Arm (Datum) | Design 4: Dual Arm Plotter |
 |---|:---:|:---:|:---:|:---:|
-| Cost | 0 | + | - | + |
-| Ease of fabrication | 0 | + | - | 0 |
-| Ease of use | 0 | + | - | + |
-| Pattern variety | 0 | 0 | + | + |
-| Drawing accuracy | 0 | - | + | + |
-| Portability | 0 | + | - | 0 |
-| Safety | 0 | + | - | 0 |
-| Component availability | 0 | + | - | + |
-| **Total (+)** | **0** | **5** | **1** | **4** |
-| **Total (-)** | **0** | **1** | **6** | **0** |
-| **Net Score** | **0** | **+4** | **-5** | **+4** |
+| Cost | + | - | 0 | - |
+| Ease of fabrication | + | - | 0 | - |
+| Ease of use | 0 | + | 0 | 0 |
+| Pattern variety | 0 | + | 0 | + |
+| Drawing accuracy | - | - | 0 | + |
+| Portability | + | + | 0 | - |
+| Safety | 0 | 0 | 0 | 0 |
+| Component availability | + | 0 | 0 | - |
+| **Total (+)** | **3** | **2** | **0** | **2** |
+| **Total (-)** | **2** | **3** | **0** | **4** |
+| **Net Score** | **+1** | **-1** | **0** | **-2** |
 
+### Legend
+- `+` = Better than datum
+- `0` = Same as datum
+- `-` = Worse than datum
+
+**Datum: Design 3 – Polar Arm**
 ### Legend
 
 - `+` = Better than the datum
@@ -32,59 +36,37 @@
 
 ### Conclusion
 
-The **Pendulum Scribbler** scores highest in the basic Pugh evaluation because it is economical, relatively simple, and easy to fabricate.
 
-The **Rotating Turntable** provides better pattern variety, control, drawing stability, and demonstration value, although it is slightly more complex and expensive.
 
 **Selected concept:** 
 
 # 5.1 Justification for the Scores Given
 
-## Design 1 — Datum
+## Task 3: Justification for the Scores Given
 
-| Objective | Score Allocated | Justification for the Score |
-|---|---:|---|
-| Safety | 0 | Datum |
-| Ease of use | 0 | Datum |
-| Portability | 0 | Datum |
-| Use of standard components | 0 | Datum |
-| Cost | 0 | Datum |
+| Design No. | Objective | Score Allocated | Justification for the Score |
+|---:|---|---:|---|
+| **1** | **Safety** | +2 | The rotating platform and controlled pen movement reduce the risk of sudden movement and exposed moving parts. |
+|  | **Ease of use** | +3 | Simple operation with basic controls makes the design easy to operate. |
+|  | **Portability** | +2 | Compact structure and lightweight materials make it relatively easy to carry. |
+|  | **Use of standard** | +4 | Uses commonly available components such as DC geared motors, Arduino, motor driver, switches and standard fasteners. |
+|  | **Cost** | +5 | Requires fewer complex components and can be fabricated using economical materials such as MDF or plywood. |
+| **2** | **Safety** | +1 | The design can be operated safely, although multiple wheels and motors introduce additional moving components. |
+|  | **Ease of use** | +2 | Easy to start and operate, but coordinated wheel movement requires proper control. |
+|  | **Portability** | +3 | Compact and lightweight, making it convenient to carry. |
+|  | **Use of standard** | 0 | Uses commonly available motors, wheels and electronic components, similar to the datum. |
+|  | **Cost** | -2 | Requires multiple motors and omniwheels, increasing the overall cost. |
+| **3 (Datum)** | **Safety** | 0 | Datum. |
+|  | **Ease of use** | 0 | Datum. |
+|  | **Portability** | 0 | Datum. |
+|  | **Use of standard** | 0 | Datum. |
+|  | **Cost** | 0 | Datum. |
+| **4** | **Safety** | 0 | Comparable safety can be achieved, but the articulated arms introduce additional moving parts. |
+|  | **Ease of use** | -4 | Requires coordinated movement of two arms and more precise control. |
+|  | **Portability** | -2 | The larger mechanical structure makes it less convenient to transport. |
+|  | **Use of standard** | -4 | Requires more specialized mechanical components and accurately fabricated joints. |
+|  | **Cost** | -5 | Additional motors, joints and mechanical components increase the overall cost. |
 
----
-
-## Design 2
-
-| Objective | Score Allocated | Justification for the Score |
-|---|---:|---|
-| Safety | +9 | Safer due to simpler and more stable movement with fewer exposed moving parts. |
-| Ease of use | +7 | Simple operation and fewer adjustments are required during use. |
-| Portability | +5 | Compact and lightweight construction makes it easier to move. |
-| Use of standard components | 0 | Uses components that are comparable to those used in the datum design. |
-| Cost | 0 | Expected cost is approximately the same as the datum design. |
-
----
-
-## Design 3
-
-| Objective | Score Allocated | Justification for the Score |
-|---|---:|---|
-| Safety | -9 | More moving components and greater mechanical complexity increase the possibility of unsafe operation. |
-| Ease of use | -7 | Requires more setup, adjustment and control compared with the datum. |
-| Portability | -5 | Larger and heavier construction makes transportation more difficult. |
-| Use of standard components | -6 | Requires more specialized components and mechanisms. |
-| Cost | -6 | Additional motors, mechanisms and structural components increase the overall cost. |
-
----
-
-## Design 4
-
-| Objective | Score Allocated | Justification for the Score |
-|---|---:|---|
-| Safety | 0 | Safety is considered comparable to the datum design. |
-| Ease of use | -7 | The mechanism requires more manual setup and adjustment before operation. |
-| Portability | 0 | Portability is approximately comparable to the datum. |
-| Use of standard components | -6 | Requires some specialized or custom-fabricated components. |
-| Cost | 0 | Expected cost is approximately the same as the datum design. |
 
 # 5.2 Selected Design
 
@@ -106,7 +88,7 @@ The design provides a good balance between **cost, mechanical simplicity, contro
 - Demonstrates mechanical, electrical, and programming concepts
 - Suitable for a compact and portable prototype
 
-**Final Selected Concept: **
+**Final Selected Concept: Roatating Turntable scribble bot**
 
 # 5.3 Product Architecture – Scribbling Bot
 
