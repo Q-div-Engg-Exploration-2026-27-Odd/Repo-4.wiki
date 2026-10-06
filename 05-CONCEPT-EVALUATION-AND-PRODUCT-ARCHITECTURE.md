@@ -2,22 +2,27 @@
 
 **Datum / Reference Concept:** Differential-Drive Scribbling Bot
 
-| Criteria | Differential Drive (Datum) | Pendulum Scribbler | Rotating Turntable |
-|---|:---:|:---:|:---:|
-| Low cost | 0 | + | - |
-| Low complexity | 0 | + | - |
-| Ease of fabrication | 0 | + | - |
-| Pattern variety | 0 | 0 | + |
-| Pattern control | 0 | - | + |
-| Drawing stability | 0 | 0 | + |
-| Compactness | 0 | + | 0 |
-| Ease of programming | 0 | + | 0 |
-| Safety | 0 | 0 | 0 |
-| Mechanical / engineering value | 0 | + | + |
-| Ease of demonstration | 0 | 0 | + |
-| **Total (+)** | — | **6** | **4** |
-| **Total (-)** | — | **2** | **2** |
-| **Net Score** | **0** | **+4** | **+2** |
+# Pugh Chart – Scribbling Bot
+
+| Criteria | Design 1 (Datum) | Design 2 | Design 3 | Design 4 |
+|---|:---:|:---:|:---:|:---:|
+| Cost | 0 | + | - | + |
+| Ease of fabrication | 0 | + | - | 0 |
+| Ease of use | 0 | + | - | + |
+| Pattern variety | 0 | 0 | + | + |
+| Drawing accuracy | 0 | - | + | + |
+| Portability | 0 | + | - | 0 |
+| Safety | 0 | + | - | 0 |
+| Component availability | 0 | + | - | + |
+| **Total (+)** | **0** | **5** | **1** | **4** |
+| **Total (-)** | **0** | **1** | **6** | **0** |
+| **Net Score** | **0** | **+4** | **-5** | **+4** |
+
+### Legend
+
+- `+` = Better than the datum
+- `0` = Same as the datum
+- `-` = Worse than the datum
 
 ### Legend
 
