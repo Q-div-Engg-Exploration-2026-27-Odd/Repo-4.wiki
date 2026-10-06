@@ -16,7 +16,7 @@
     </tr>
     <tr>
       <td align="center">2</td>
-      <td>Bhumila K</td>
+      <td>Bhumika K</td>
       <td align="center">1752</td>
       <td align="center">01FE26BEC206</td>
     </tr>
