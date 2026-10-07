@@ -32,29 +32,29 @@
 |  | **Portability** | +7 | Compact structure and lightweight materials make it relatively easy to carry. |
 |  | **Component availibility** | +6 | Uses commonly available motors, wheels and electronic components, similar to the datum. |
 |  | **Cost** | +8 | Requires fewer complex components and can be fabricated using economical materials such as MDF or plywood. |
-|  | *Pattern variety* | 0 | Similar pattern-generating capability to the datum; can produce circular, spiral and radial patterns, but has less flexibility than more advanced plotting mechanisms. |
-|  | *Drawing accuracy* | -8 | Lower accuracy than the datum because continuous rotation and radial pen movement can introduce small positioning errors. 
+|  | **Pattern variety** | 0 | Similar pattern-generating capability to the datum; can produce circular, spiral and radial patterns, but has less flexibility than more advanced plotting mechanisms. |
+|  | **Drawing accuracy** | -8 | Lower accuracy than the datum because continuous rotation and radial pen movement can introduce small positioning errors. 
 | **2** | **Safety** | 0 | The design can be operated safely, although multiple wheels and motors introduce additional moving components. |
 |  | **Ease of use** | +6 | Easy to start and operate, but coordinated wheel movement requires proper control. |
 |  | **Portability** | +7 | Compact and lightweight, making it convenient to carry. |
 |  | **Component availability** | 0 | Uses commonly available motors, wheels and electronic components, similar to the datum. |
 |  | **Cost** | -8 | Requires multiple motors and omniwheels, increasing the overall cost. |
-|  | *Pattern variety* | +6 | Omniwheel movement provides motion in multiple directions, allowing a wide range of complex and irregular patterns. |
-|  | *Drawing accuracy* | -8 | Wheel-based movement may introduce positioning errors due to wheel slip and difficulty in precisely controlling multiple motors. |
+|  | **Pattern variety** | +6 | Omniwheel movement provides motion in multiple directions, allowing a wide range of complex and irregular patterns. |
+|  | **Drawing accuracy** | -8 | Wheel-based movement may introduce positioning errors due to wheel slip and difficulty in precisely controlling multiple motors. |
 | **3 (Datum)** | **Safety** | 0 | Datum. |
 |  | **Ease of use** | 0 | Datum. |
 |  | **Portability** | 0 | Datum. |
 |  | **Component availability** | 0 | Datum. |
 |  | **Cost** | 0 | Datum. |
-|  | *Pattern variety* | 0 | Datum. |
-|  | *Drawing accuracy* | 0 | Datum. |
+|  | **Pattern variety** | 0 | Datum. |
+|  | **Drawing accuracy** | 0 | Datum. |
 | **4** | **Safety** | 8 | Dual arms provide stability and safety for the user. |
 |  | **Ease of use** | 0 | Requires coordinated movement of two arms and more precise control. |
 |  | **Portability** | -7 | The larger mechanical structure makes it less convenient to transport. |
 |  | **Component availability** | -6 | Requires more specialized mechanical components and accurately fabricated joints. |
 |  | **Cost** | -8 | Additional motors, joints and mechanical components increase the overall cost. |
-|  | *Pattern variety* | +6 | Independent movement of two arms provides a high degree of freedom, allowing complex geometric and customized patterns. |
-|  | *Drawing accuracy* | +8 | The articulated arm mechanism provides precise and controlled pen positioning, resulting in higher drawing accuracy than the datum. |
+|  | **Pattern variety** | +6 | Independent movement of two arms provides a high degree of freedom, allowing complex geometric and customized patterns. |
+|  | **Drawing accuracy** | +8 | The articulated arm mechanism provides precise and controlled pen positioning, resulting in higher drawing accuracy than the datum. |
 
 
 # 5.2 Selected Design
