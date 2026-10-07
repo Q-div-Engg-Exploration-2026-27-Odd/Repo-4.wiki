@@ -124,7 +124,7 @@ Mechanical System, Electrical System, Control System, Drawing System, and Struct
 | 2 | Drawing and Motion System | DC Geared Motors, Turntable, Rack & Pinion, Pen Holder |
 | 3 | Power, Sensing and Safety System | Battery, Switch, Limit Switches, Wiring |
 
-# Activity 3: Interaction Details
+#  Interaction Details
 
 ## Interaction Between Subsystem 1 and Subsystem 2
 
