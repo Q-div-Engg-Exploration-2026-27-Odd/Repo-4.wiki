@@ -16,7 +16,7 @@
 | **Total (-)** | **2** | **3** | **0** | **4** |
 | **Net Score** | **+1** | **-1** | **0** | **-2** |
 
-### Legend
+### Symbols
 - `+` = Better than datum
 - `0` = Same as datum
 - `-` = Worse than datum
