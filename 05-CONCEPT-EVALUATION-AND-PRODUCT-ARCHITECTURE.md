@@ -6,15 +6,15 @@
 |---|:---:|:---:|:---:|:---:|
 | Cost (8) | + | - | 0 | - |
 | Ease of fabrication (7) | + | - | 0 | - |
-| Ease of use (6) | 0 | + | 0 | 0 |
+| Ease of use (6) | + | + | 0 | 0 |
 | Pattern variety (6) | 0 | + | 0 | + |
 | Drawing accuracy (8) | - | - | 0 | + |
 | Portability (7) | + | + | 0 | - |
-| Safety (8) | 0 | 0 | 0 | 0 |
+| Safety (8) | + | 0 | 0 | 0 |
 | Component availability (6) | + | 0 | 0 | - |
-| **Total (+)** | **28** | **19** | **0** | **14** |
+| **Total (+)** | **42** | **19** | **0** | **14** |
 | **Total (-)** | **8** | **23** | **0** | **28** |
-| **Net Score** | **20** | **-4** | **0** | **-14** |
+| **Net Score** | **34** | **-4** | **0** | **-14** |
 
 ### Symbols
 - `+` = Better than datum
@@ -28,26 +28,26 @@
 
 | Design No. | Objective | Score Allocated | Justification for the Score |
 |---:|---|---:|---|
-| **1** | **Safety** | +2 | The rotating platform and controlled pen movement reduce the risk of sudden movement and exposed moving parts. |
-|  | **Ease of use** | +3 | Simple operation with basic controls makes the design easy to operate. |
-|  | **Portability** | +2 | Compact structure and lightweight materials make it relatively easy to carry. |
-|  | **Use of standard** | +4 | Uses commonly available components such as DC geared motors, Arduino, motor driver, switches and standard fasteners. |
-|  | **Cost** | +5 | Requires fewer complex components and can be fabricated using economical materials such as MDF or plywood. |
-| **2** | **Safety** | +1 | The design can be operated safely, although multiple wheels and motors introduce additional moving components. |
-|  | **Ease of use** | +2 | Easy to start and operate, but coordinated wheel movement requires proper control. |
-|  | **Portability** | +3 | Compact and lightweight, making it convenient to carry. |
-|  | **Use of standard** | 0 | Uses commonly available motors, wheels and electronic components, similar to the datum. |
-|  | **Cost** | -2 | Requires multiple motors and omniwheels, increasing the overall cost. |
+| **1** | **Safety** | +8 | The rotating platform and controlled pen movement reduce the risk of sudden movement and exposed moving parts. |
+|  | **Ease of use** | +6 | Simple operation with basic controls makes the design easy to operate. |
+|  | **Portability** | +7 | Compact structure and lightweight materials make it relatively easy to carry. |
+|  | **Component availibility** | +6 | Uses commonly available motors, wheels and electronic components, similar to the datum. |
+|  | **Cost** | +8 | Requires fewer complex components and can be fabricated using economical materials such as MDF or plywood. |
+| **2** | **Safety** | 0 | The design can be operated safely, although multiple wheels and motors introduce additional moving components. |
+|  | **Ease of use** | +6 | Easy to start and operate, but coordinated wheel movement requires proper control. |
+|  | **Portability** | +7 | Compact and lightweight, making it convenient to carry. |
+|  | **Component availability** | 0 | Uses commonly available motors, wheels and electronic components, similar to the datum. |
+|  | **Cost** | -8 | Requires multiple motors and omniwheels, increasing the overall cost. |
 | **3 (Datum)** | **Safety** | 0 | Datum. |
 |  | **Ease of use** | 0 | Datum. |
 |  | **Portability** | 0 | Datum. |
-|  | **Use of standard** | 0 | Datum. |
+|  | **Component availability** | 0 | Datum. |
 |  | **Cost** | 0 | Datum. |
 | **4** | **Safety** | 0 | Comparable safety can be achieved, but the articulated arms introduce additional moving parts. |
-|  | **Ease of use** | -4 | Requires coordinated movement of two arms and more precise control. |
-|  | **Portability** | -2 | The larger mechanical structure makes it less convenient to transport. |
-|  | **Use of standard** | -4 | Requires more specialized mechanical components and accurately fabricated joints. |
-|  | **Cost** | -5 | Additional motors, joints and mechanical components increase the overall cost. |
+|  | **Ease of use** | 0 | Requires coordinated movement of two arms and more precise control. |
+|  | **Portability** | -7 | The larger mechanical structure makes it less convenient to transport. |
+|  | **Component availability** | -6 | Requires more specialized mechanical components and accurately fabricated joints. |
+|  | **Cost** | -8 | Additional motors, joints and mechanical components increase the overall cost. |
 
 
 # 5.2 Selected Design
