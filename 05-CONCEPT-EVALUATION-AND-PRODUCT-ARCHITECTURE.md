@@ -1,6 +1,6 @@
 # Pugh Chart – Scribbling Bot
 
-**Datum / Reference Concept:** Polar arm Scribbling Bot
+**Datum / Reference Concept:** Polar Arm Scribbling Bot
 
 | Criteria | Design 1: Rotating Turntable | Design 2: Omniwheel | Design 3: Polar Arm (Datum) | Design 4: Dual Arm Plotter |
 |---|:---:|:---:|:---:|:---:|
