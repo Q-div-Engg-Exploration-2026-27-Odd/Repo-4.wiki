@@ -21,24 +21,7 @@
 - `0` = Same as datum
 - `-` = Worse than datum
 
-**Datum: Design 3 – Polar Arm**
-### Legend
 
-- `+` = Better than the datum
-- `0` = Same as the datum
-- `-` = Worse than the datum
-
-### Legend
-
-- `+` = Better than the datum
-- `0` = Same as the datum
-- `-` = Worse than the datum
-
-### Conclusion
-
-
-
-**Selected concept:** 
 
 # 5.1 Justification for the Scores Given
 
