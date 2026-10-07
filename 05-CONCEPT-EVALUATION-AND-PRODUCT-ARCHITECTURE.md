@@ -58,6 +58,8 @@
 
 
 # 5.2 Selected Design
+  
+<img width="1080" height="1536" alt="image" src="https://github.com/user-attachments/assets/5389ca1e-88a5-47d0-b2bc-301e15754083" />
 
 ## Selected Concept: Rotating Turntable Scribbler
 
