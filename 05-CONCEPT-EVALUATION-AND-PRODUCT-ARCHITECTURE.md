@@ -5,16 +5,15 @@
 | Criteria | Design 1: Rotating Turntable | Design 2: Omniwheel | Design 3: Polar Arm (Datum) | Design 4: Dual Arm Plotter |
 |---|:---:|:---:|:---:|:---:|
 | Cost (8) | + | - | 0 | - |
-| Ease of fabrication (7) | + | - | 0 | - |
 | Ease of use (6) | + | + | 0 | 0 |
 | Pattern variety (6) | 0 | + | 0 | + |
 | Drawing accuracy (8) | - | - | 0 | + |
 | Portability (7) | + | + | 0 | - |
-| Safety (8) | + | 0 | 0 | 0 |
+| Safety (8) | + | 0 | 0 | + |
 | Component availability (6) | + | 0 | 0 | - |
-| **Total (+)** | **42** | **19** | **0** | **14** |
-| **Total (-)** | **8** | **23** | **0** | **28** |
-| **Net Score** | **34** | **-4** | **0** | **-14** |
+| **Total (+)** | **35** | **19** | **0** | **22** |
+| **Total (-)** | **8** | **16** | **0** | **21** |
+| **Net Score** | **27** | **3** | **0** | **1** |
 
 ### Symbols
 - `+` = Better than datum
@@ -43,7 +42,7 @@
 |  | **Portability** | 0 | Datum. |
 |  | **Component availability** | 0 | Datum. |
 |  | **Cost** | 0 | Datum. |
-| **4** | **Safety** | 0 | Comparable safety can be achieved, but the articulated arms introduce additional moving parts. |
+| **4** | **Safety** | 8 | Dual arms provide stability and safety for the user. |
 |  | **Ease of use** | 0 | Requires coordinated movement of two arms and more precise control. |
 |  | **Portability** | -7 | The larger mechanical structure makes it less convenient to transport. |
 |  | **Component availability** | -6 | Requires more specialized mechanical components and accurately fabricated joints. |
