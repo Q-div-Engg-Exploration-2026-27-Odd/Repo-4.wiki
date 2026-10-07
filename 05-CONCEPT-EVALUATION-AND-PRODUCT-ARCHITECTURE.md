@@ -4,16 +4,28 @@
 
 | Criteria | Design 1: Rotating Turntable | Design 2: Omniwheel | Design 3: Polar Arm (Datum) | Design 4: Dual Arm Plotter |
 |---|:---:|:---:|:---:|:---:|
-| Cost (8) | + | - | 0 | - |
-| Ease of use (6) | + | + | 0 | 0 |
-| Pattern variety (6) | 0 | + | 0 | + |
-| Drawing accuracy (8) | - | - | 0 | + |
-| Portability (7) | + | + | 0 | - |
-| Safety (8) | + | 0 | 0 | + |
-| Component availability (6) | + | 0 | 0 | - |
+| Cost  | + | - | 0 | - |
+| Ease of use  | + | + | 0 | 0 |
+| Pattern variety  | 0 | + | 0 | + |
+| Drawing accuracy | - | - | 0 | + |
+| Portability | + | + | 0 | - |
+| Safety | + | 0 | 0 | + |
+| Component availability  | + | 0 | 0 | - |
 | **Total (+)** | **35** | **19** | **0** | **22** |
 | **Total (-)** | **8** | **16** | **0** | **21** |
 | **Net Score** | **27** | **3** | **0** | **1** |
+
+## Weight to Objectives
+
+| Criteria | Weights |
+|---|---:|
+| Cost | 8 |
+| Ease of use | 6 |
+| Pattern Variety | 6 |
+| Drawing accuracy | 8 |
+| Portability | 7 |
+| Safety | 8 |
+| Component availability | 6 |
 
 ### Symbols
 - `+` = Better than datum
