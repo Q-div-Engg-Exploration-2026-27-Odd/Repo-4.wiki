@@ -119,9 +119,9 @@ Mechanical System, Electrical System, Control System, Drawing System, and Struct
 
 | Sl. No. | Subsystem | Main Components |
 |---:|---|---|
-| 1 | Control and Pattern Generation | Arduino, Motor Driver, Control Program |
-| 2 | Drawing and Motion System | DC Geared Motors, Turntable, Rack & Pinion, Pen Holder |
-| 3 | Power, Sensing and Safety System | Battery, Switch, Limit Switches, Wiring |
+| 1 | Control and Pattern Generation Unit | Arduino, Motor Driver, Control Program |
+| 2 | Drawing and Motion Unit | DC Geared Motors, Turntable, Rack & Pinion, Pen Holder |
+| 3 | Power, Sensing and Safety Unit | Battery, Switch, Limit Switches, Wiring |
 
 #  Interaction Details
 
