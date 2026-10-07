@@ -25,7 +25,6 @@
 
 # 5.1 Justification for the Scores Given
 
-## Task 3: Justification for the Scores Given
 
 | Design No. | Objective | Score Allocated | Justification for the Score |
 |---:|---|---:|---|
@@ -111,11 +110,11 @@ Mechanical System, Electrical System, Control System, Drawing System, and Struct
                     CONTROLLED PATTERN
 ```
 
-## 5.4 FUNCTION CLUSTERING
+## 5.4 Function Clustering 
 
 <img width="1536" height="1024" alt="function-cluster" src="https://github.com/user-attachments/assets/b448d19e-8dd6-47fd-a75d-66698ecc917e" />
 
-# 5.5 INTERACTION BETWEEN SUBSYSTEMS
+# 5.5 Interaction between Subsystems
 ##  Subsystem List
 
 | Sl. No. | Subsystem | Main Components |
